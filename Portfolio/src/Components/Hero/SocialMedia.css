@@ -1,0 +1,45 @@
+.social-media {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-media a {
+  font-size: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  color: #fff;
+  background: #323;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+/* LinkedIn */
+.social-media a.linkedin {
+    border: 2px solid white;
+}
+.social-media a.linkedin:hover {
+  background: #004182;
+}
+
+/* GitHub */
+.social-media a.github {
+    border: 2px solid white;
+}
+.social-media a.github:hover {
+  background: #000;
+}
+
+/* Telegram */
+.social-media a.telegram {
+    border: 2px solid white;
+}
+.social-media a.telegram:hover {
+  background: #005f8c;
+}

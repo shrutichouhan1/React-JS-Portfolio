@@ -1,0 +1,116 @@
+.hero{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.hero img{
+    margin-top: 80px;
+    height: 230px;
+     width: 230px;
+     border-radius: 50%;
+}
+
+.hero h1{
+    text-align: center;
+    max-width: 80%;
+    font-size: 90px;
+    font-weight: 600;
+    background: linear-gradient(270deg, #DF8908 10%, #B415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero h2{
+    text-align: center;
+    width: 65%;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 45px;
+}
+
+.hero h3{
+    text-align: center;
+    width: 30%;
+    font-size: 25px;
+    font-weight: 500;
+    /* line-height: 40px; */
+}
+
+.hero-action{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 24px;
+    font-weight: 500px;
+    margin-bottom: 50px;
+}
+
+.hero-connect{
+    padding: 25px 45px;
+    border-radius: 50px;
+    background: linear-gradient(270deg, #DF8908 10%, #B415FF 100%);
+    cursor: pointer;
+}
+.hero-connect:hover{
+    border: 2px solid #fff;
+}
+
+.hero-resume{
+    padding: 22px 70px;
+    border-radius: 50px;
+    border: 2px solid #fff;
+    cursor: pointer;
+    background: linear-gradient(270deg, #DF8908 10%, #B415FF 100%);
+}
+
+.hero-resume:hover{
+    border-color: #B415FF;
+}
+
+
+
+@media (max-width: 768px) {
+    .hero img{
+        width: 240px;
+        margin-top: 100px;
+    }
+
+    .hero h1{
+        font-size: 55px;
+        width: 90%;
+    }
+
+    .hero h2{
+        font-size: 30px;
+        width: 90%;
+        line-height: 20px;
+    }
+
+    .hero h3{
+        font-size: 18px;
+        width: 60%;
+        line-height: 25px;
+        margin: 10px 0px;
+    }
+
+    .hero-action{
+        margin-bottom: 50px;
+        font-weight: 500;
+        gap: 15px;
+        font-size: 20px;
+    }
+
+    .hero-connect{
+        padding: 18px 30px;
+        font-size: 20px;
+    }
+
+    .hero-resume{
+        padding: 20px 50px;
+        font-size: 20px;
+        border-radius: 40px;
+    }
+}
